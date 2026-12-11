@@ -1,4 +1,5 @@
 Code Review
+https://www.youtube.com/watch?v=77wF2ICsPAI
 Artifact Description
 
 The artifact selected for this capstone project is the Travlr Getaways full-stack web application that was originally developed during CS-465 Full Stack Development. The application uses Angular for the frontend, Node.js and Express for the backend, MongoDB for data storage, and REST APIs to facilitate communication between the application layers. The purpose of the application is to allow users to browse travel packages while providing administrators with tools to manage trip information.
