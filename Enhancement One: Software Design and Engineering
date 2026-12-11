@@ -1,0 +1,52 @@
+Enhancement One: Software Design and Engineering
+Artifact Description
+The artifact selected for this enhancement is the Travlr Getaways full-stack web application originally developed during CS-465 Full Stack Development. The application uses Angular for the frontend, Node.js and Express for the backend, MongoDB for data storage, and JSON Web Tokens (JWT) for authentication. The original application allowed administrators to manage travel package information while users could browse available travel packages through a web-based interface.
+
+Justification for Inclusion
+I selected this artifact because it demonstrates many of the software engineering concepts developed throughout the Computer Science program, including application architecture, full-stack development, authentication, authorization, API development, and secure coding practices. The application provided a strong foundation for enhancement because it already contained working frontend and backend components but lacked several features expected in a complete travel management system.
+
+The original application allowed users to browse available trips but did not support reservations. To address this limitation, I implemented a complete reservation management system that significantly expanded the application's functionality.
+
+The enhancement introduced a new MongoDB reservation model that stores reservation information including user information, trip details, guest counts, special requests, reservation status, and timestamps.
+
+On the backend, I developed a reservations controller that supports reservation creation, retrieval, updating, confirmation, and cancellation. Ownership verification was implemented to ensure users can only access reservations associated with their accounts. Input validation was also added to improve data integrity and reliability.
+
+To improve security and access control, I implemented role-based authorization. A role field was added to the user model and included within the JWT payload. Administrator-only functionality was then implemented through a reservation confirmation workflow that allows authorized users to change reservation status from pending to confirmed.
+
+I also implemented duplicate reservation prevention to ensure users cannot create multiple active reservations for the same trip. This business rule improves data integrity while preventing accidental duplicate bookings.
+
+On the frontend, I added Angular models, services, routes, and components supporting reservation management. Users can create, update, view, and cancel reservations while administrators can confirm reservations. Navigation updates were also added to improve usability and provide direct access to reservation features.
+
+Skills Demonstrated
+This enhancement demonstrates:
+
+Full-stack application development
+Software architecture and design
+REST API development
+Authentication and authorization
+Role-based access control
+Secure coding practices
+Input validation
+Business-rule implementation
+Frontend and backend integration
+Angular development
+MongoDB schema design
+Testing and validation
+Course Outcomes Supported
+Outcome 3
+This enhancement demonstrates the design and evaluation of a computing solution that addresses a real-world business need through reservation management, workflow controls, and business-rule enforcement.
+
+Outcome 4
+This enhancement demonstrates the use of Angular, Node.js, Express, MongoDB, JWT authentication, and REST APIs to implement a software solution that adds meaningful value to users and administrators.
+
+Outcome 5
+This enhancement demonstrates a security mindset through authentication, authorization, ownership verification, role-based access control, duplicate-booking prevention, protected API routes, and validation controls.
+
+Reflection
+This enhancement significantly improved my understanding of software engineering and full-stack application development. One of the most valuable lessons I learned was the importance of building applications that maintain a clear separation between models, controllers, routes, services, and user interfaces. As the complexity of the project increased, maintaining an organized structure became critical for maintainability and scalability.
+
+One challenge I encountered was integrating reservation functionality into the existing architecture while maintaining compatibility with the authentication system and frontend components. I also expanded the authentication system to support role-based authorization and administrative workflows. These additions required changes across multiple layers of the application and strengthened my understanding of access control and secure software design.
+
+Implementing duplicate reservation prevention introduced additional business logic that ensured reservation data remained consistent and accurate. This enhancement demonstrated the importance of validation and data integrity in software systems.
+
+Overall, this enhancement strengthened my skills in software design, architecture, authentication, authorization, validation, troubleshooting, and secure application development. It also provided valuable experience developing a complete software solution that aligns closely with my long-term goal of pursuing a career in cybersecurity.
