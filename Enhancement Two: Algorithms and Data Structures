@@ -1,0 +1,94 @@
+Enhancement Two: Algorithms and Data Structures
+Artifact Description
+
+The artifact selected for this enhancement is the Travlr Getaways full-stack web application originally developed in CS-465 Full Stack Development. The application uses Angular for the frontend, Node.js and Express for the backend, MongoDB for data storage, and RESTful APIs for communication between application layers. The original application allowed users to view travel packages and administrators to manage trip information, but it lacked efficient ways for users to locate trips matching their preferences.
+
+Justification for Inclusion
+
+I selected this artifact because it provided an opportunity to demonstrate algorithmic thinking and data-processing techniques within a real-world application. While the original application successfully displayed travel information, users could only view all available trips or retrieve a trip by its unique code. As the number of available travel packages increases, manually searching through all trips becomes inefficient and creates a poor user experience.
+
+To improve the application, I implemented advanced search, filtering, and sorting functionality. On the backend, I created a new GET /api/trips/search endpoint that performs case-insensitive keyword searches across trip names, resorts, descriptions, and trip codes. This allows users to quickly locate relevant travel packages without manually reviewing every available trip.
+
+I also implemented filtering algorithms that allow users to narrow results using trip duration and price ranges. Additional logic was required to process trip data because much of the information was stored as strings rather than numeric values. The system now converts and evaluates these values before returning filtered results.
+
+In addition to searching and filtering, I implemented sorting algorithms that organize trips alphabetically, by trip length, or by price. Users can sort results in ascending or descending order depending on their preferences. These improvements allow users to process large amounts of travel information more efficiently and find trips that better match their needs.
+
+On the frontend, I enhanced the Angular Trip Listing component by creating a full search panel that includes keyword searching, trip duration filters, price filters, sorting controls, result counts, loading indicators, reset functionality, and empty-state messaging. I also added a searchTrips() method to the Angular service layer to communicate with the new backend search endpoint and return structured results to the user interface.
+
+Unlike a simple user interface update, this enhancement introduced algorithms that evaluate search criteria, filter datasets, sort results, and dynamically process user requests. These features improve both application usability and scalability while demonstrating practical uses of algorithms and data structures.
+
+Enhancement Files and Components
+Backend Components
+app_api/controllers/trips.js
+Added tripsSearch() controller function
+Implemented case-insensitive searching across:
+Trip name
+Resort
+Description
+Trip code
+Added minimum and maximum trip duration filtering
+Added minimum and maximum price filtering
+Implemented sorting algorithms for:
+Name
+Price
+Trip length
+Added ascending and descending sorting support
+app_api/routes/index.js
+Added GET /api/trips/search
+Configured route ordering to avoid conflicts with trip code routes
+Frontend Components
+app_admin/src/app/services/trip-data.service.ts
+Added searchTrips() method
+Added dynamic query parameter support
+Added typed search results
+app_admin/src/app/trip-listing/trip-listing.component.ts
+Added search state management
+Added search execution functionality
+Added filtering functionality
+Added sorting functionality
+Added reset functionality
+Improved trip deletion behavior to preserve active searches
+app_admin/src/app/trip-listing/trip-listing.component.html
+Added keyword search input
+Added duration filters
+Added price filters
+Added sorting controls
+Added search and reset buttons
+Added result counts
+Added empty-state messaging
+Skills Demonstrated
+
+This enhancement demonstrates:
+
+Algorithm design
+Data processing
+Search algorithms
+Filtering algorithms
+Sorting algorithms
+Problem solving
+Full-stack development
+REST API development
+Angular service integration
+User interface development
+Application optimization
+Testing and validation
+Course Outcomes Supported
+Outcome 3
+
+This enhancement demonstrates the design and evaluation of computing solutions using algorithmic principles. The implementation required evaluating user requirements, processing data efficiently, and designing search, filtering, and sorting algorithms that improve application functionality.
+
+Outcome 4
+
+This enhancement demonstrates the use of Angular, Node.js, Express, MongoDB, REST APIs, and modern software development practices to implement a solution that delivers meaningful value to users.
+
+Reflection
+
+This enhancement helped me better understand how algorithms are used within real-world software applications. Before completing this project, searching and sorting often felt like isolated programming exercises. Implementing these features within a full-stack application showed me how algorithmic thinking directly improves both usability and system functionality.
+
+One challenge I encountered was working with trip data that was stored as strings rather than numeric values. Trip lengths and prices had to be parsed and converted before filtering and sorting operations could be performed correctly. Developing this logic improved my understanding of data processing and highlighted how data structure decisions affect software functionality.
+
+Another challenge involved balancing functionality and usability. I wanted users to have powerful filtering and sorting capabilities without making the interface overwhelming or difficult to use. Designing the search controls and ensuring they worked correctly with the backend required careful planning and testing.
+
+The enhancement was successfully tested using Postman and the live MongoDB database. Testing verified keyword searching, duration filtering, price filtering, sorting behavior, response structure, and frontend integration. All test assertions passed successfully, confirming that the algorithms function as intended.
+
+Overall, this enhancement strengthened my skills in algorithm design, data processing, searching, filtering, sorting, testing, and full-stack application development. It also demonstrated how algorithmic thinking can be used to improve software usability, efficiency, and scalability while supporting real-world user needs.
