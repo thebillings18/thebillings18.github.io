@@ -1,0 +1,135 @@
+Code Review
+Artifact Description
+
+The artifact selected for this capstone project is the Travlr Getaways full-stack web application that was originally developed during CS-465 Full Stack Development. The application uses Angular for the frontend, Node.js and Express for the backend, MongoDB for data storage, and REST APIs to facilitate communication between the application layers. The purpose of the application is to allow users to browse travel packages while providing administrators with tools to manage trip information.
+
+This artifact was selected because it provided opportunities to demonstrate growth across multiple areas of computer science, including software engineering, algorithms and data structures, database management, and cybersecurity. The application already contained a strong foundation and could be enhanced significantly to demonstrate more advanced skills and meet the objectives of the Computer Science program outcomes.
+
+Existing Functionality
+
+Before enhancements were implemented, the application provided basic travel package management functionality. Users could view available travel packages and browse trip information through the customer-facing interface. Administrators could log in through the Angular administrative application and manage trip information using create, read, update, and delete operations.
+
+The system included:
+
+Angular administrative interface
+Node.js and Express backend API
+MongoDB database integration
+JWT authentication
+Trip management functionality
+Customer-facing trip listings
+Administrative trip maintenance
+
+While the foundation of the application was solid, it lacked several features that would make it function more like a complete travel management platform.
+
+Code Analysis
+
+During the code review process, I evaluated the existing functionality, software architecture, database structure, algorithms, and security controls.
+
+Several strengths were identified:
+
+The application followed a full-stack architecture.
+Authentication was already implemented using JWT tokens.
+MongoDB integration was functioning correctly.
+The project used a clear separation between frontend and backend components.
+REST API patterns were already established.
+
+Several opportunities for improvement were also identified:
+
+Software Engineering
+
+The system lacked a reservation management process. Users could view trips but could not create, manage, confirm, or cancel reservations. The application also lacked role-based authorization and ownership verification for reservation-related actions.
+
+Algorithms and Data Structures
+
+Trip retrieval functionality was limited. Users could retrieve all trips or locate a trip by code, but there were no searching, filtering, or sorting mechanisms to help users efficiently locate specific travel packages.
+
+Databases
+
+The database design focused primarily on storing users and trips. There was no support for reservation history, reporting, audit tracking, advanced validation, aggregation pipelines, or database optimization through indexing.
+
+Security
+
+Although JWT authentication existed, opportunities remained to strengthen authorization controls, validate user ownership of resources, improve data integrity, and implement auditing features that support accountability and historical tracking.
+
+Planned Enhancements
+
+Based on the analysis, three enhancement categories were selected.
+
+Enhancement One: Software Design and Engineering
+
+The first enhancement focused on expanding the application through the implementation of a reservation management system.
+
+Planned improvements included:
+
+Reservation creation
+Reservation updates
+Reservation cancellation
+Reservation viewing
+Role-based authorization
+Administrative approval workflows
+Duplicate reservation prevention
+Protected API endpoints
+Ownership verification
+
+These enhancements were intended to improve application functionality while demonstrating software engineering, application architecture, authentication, authorization, and secure coding practices.
+
+Enhancement Two: Algorithms and Data Structures
+
+The second enhancement focused on improving how users interact with travel package data.
+
+Planned improvements included:
+
+Keyword searching
+Price filtering
+Duration filtering
+Dynamic sorting
+Search result processing
+User-driven data retrieval
+
+These enhancements were selected to demonstrate algorithm implementation, data processing, problem solving, and user-focused design improvements.
+
+Enhancement Three: Databases
+
+The third enhancement focused on strengthening the application's database design and reporting capabilities.
+
+Planned improvements included:
+
+Status history auditing
+Reservation history tracking
+Reservation data snapshots
+Schema validation improvements
+Database indexing
+Document relationships
+Reporting endpoints
+Aggregation pipelines
+Reservation analytics
+
+These enhancements were selected to demonstrate advanced MongoDB development, data integrity, query optimization, reporting, and database design concepts.
+
+Course Outcomes Alignment
+
+The planned enhancements were selected to support all five Computer Science program outcomes.
+
+Outcome 1
+
+The enhancements support decision-making by improving reporting capabilities, reservation management, historical tracking, and database analytics that could assist administrators and stakeholders.
+
+Outcome 2
+
+The code review process, enhancement narratives, technical documentation, and ePortfolio demonstrate professional communication skills adapted for technical and nontechnical audiences.
+
+Outcome 3
+
+The search, filtering, sorting, reporting, and aggregation enhancements demonstrate the application of algorithmic principles and computing practices to solve meaningful problems.
+
+Outcome 4
+
+The enhancements demonstrate the use of modern computing tools and technologies including Angular, Node.js, Express, MongoDB, REST APIs, JWT authentication, aggregation pipelines, and database optimization techniques.
+
+Outcome 5
+
+Security-focused enhancements such as authentication, role-based authorization, ownership verification, validation, audit trails, protected API endpoints, and data integrity controls demonstrate a security mindset throughout the application design process.
+
+Conclusion
+
+This code review established the foundation for all subsequent enhancements completed during the capstone project. By analyzing the existing application, identifying limitations, and developing a structured enhancement plan, I was able to expand Travlr Getaways from a basic travel management application into a more complete full-stack platform that demonstrates software engineering, algorithms and data structures, database management, and cybersecurity principles. The enhancements that followed not only improved application functionality but also provided meaningful opportunities to demonstrate achievement of the Computer Science program outcomes.
